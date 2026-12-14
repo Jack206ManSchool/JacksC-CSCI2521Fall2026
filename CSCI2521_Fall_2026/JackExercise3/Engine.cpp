@@ -8,16 +8,19 @@ Engine::Engine()
 }
 
 /*
-TODO: deallocate any pointers used by this class
+deallocate any pointers used by this class
 */
 Engine::~Engine()
 {
-
+	delete wordGenerator;
+	delete validation;
+	delete catsAndCougars;
 }
 
 void Engine::play()
 {
-	// TODO: call the Instructions static print function
+	// Call the Instructions static print function
+	Instructions::print();
 
 	do
 	{
@@ -30,20 +33,32 @@ void Engine::play()
 			string playerGuess = getPlayerGuess(currentRound);
 
 			/*
-			TODO: determine if the player won by calling the didPlayerWin function
+				determine if the player won by calling the didPlayerWin function
+			*/	
+			if (didPlayerWin(hiddenWord, playerGuess)) {
+				//  If the player did win, output the winning message by calling the
+				//	playerWins function.Then set the winner boolean to true and break the loop.
+				playerWins();
+				winner = true;
+			}
+			else {
+				//  If the player did not win, call the incorrectGuess function and increment the
+				//	currentRound variable.
+				incorrectGuess(hiddenWord, playerGuess);
+				currentRound++;
+			}
 
-			If the player did win, output the winning message by calling the
-			playerWins function. Then set the winner boolean to true and break the loop.
-			
-			If the player did not win, call the incorrectGuess function and increment the
-			currentRound variable.
-			*/
 		}
 
 		/*
-		TODO: interrogate the winner bool variable. If the player is not a winner, call
-		the playerLoses function to output the losing message.
+		interrogate the winner bool variable. If the player is not a winner, call the playerLoses function to output the losing message.
 		*/
+		if (winner) {
+			playerWins();
+		}
+		else {
+			playerLoses();
+		}
 
 	} while (playAgain());
 }
