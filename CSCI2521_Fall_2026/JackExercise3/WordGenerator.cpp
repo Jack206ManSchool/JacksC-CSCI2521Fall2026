@@ -19,16 +19,16 @@ the words array below.
 string WordGenerator::getRandomizedWord()
 {
 	string words[] = {
-		"acre",
-		"bear",
-		"cake",
-		"dear",
-		"easy",
-		"fame",
-		"grit",
-		"home",
-		"mute",
-		"near"
+		"aero",
+		"bake",
+		"calm",
+		"dawn",
+		"ears",
+		"film",
+		"game",
+		"heat",
+		"iced",
+		"main"
 	};
 
 	string word = words[getRandomNumber()];
