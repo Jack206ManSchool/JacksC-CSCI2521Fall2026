@@ -1,3 +1,10 @@
+/**
+ * @file Exercise3_Jcrawford61.cpp
+ * @author Jack Crawford
+ * @date 2026-12-13
+ * @brief Selects random words from list
+ */
+
 #include "WordGenerator.h"
 
 WordGenerator::WordGenerator()
@@ -12,9 +19,9 @@ WordGenerator::WordGenerator(bool isDebug) : WordGenerator()
 	this->isDebug = isDebug;
 }
 
-/*
-If you want to customize your list of isograms you may update
-the words array below.
+/**
+  * @brief Returns a word from a customised word list
+  * @return String
 */
 string WordGenerator::getRandomizedWord()
 {

@@ -1,36 +1,41 @@
+/**
+ * @file CatsAndCougars.cpp
+ * @author Jack Crawford
+ * @date 2026-12-13
+ * @brief Checks and stores a word's total cats and cougars
+ */
+
 #include "CatsAndCougars.h"
 
-/*
-the constructor should call the reset function.
-The reset function will set both the cats and cougars
-class member variables to 0.
+/**
+  * @brief Engine Constructor, calls reset
 */
 CatsAndCougars::CatsAndCougars()
 {
     reset();
 }
 
-/*
-the getCats getter/accessor function only returns the value of the cats class member variable.
+/**
+  * @brief cats getter/accessor function
+  * @return Int
 */
 int CatsAndCougars::getCats()
 {
 	return cats;
 }
 
-/*
-the getCougars getter/accessor function only returns the value of the cougars class member variable.
+/**
+  * @brief cougars getter/accessor function
+  * @return Int
 */
 int CatsAndCougars::getCougars()
 {
     return cougars;
 }
 
-/*
-the count function will implement the logic to count
-cats and cougars. Ensure the reset function is called first.
-By callin the reset function, the count function ensures
-the cats and cougars class member variables are reset to 0.
+/**
+  * @brief the logic to count cats and cougars. 
+  * @return none (void)
 */
 void CatsAndCougars::count(string lword, string rword)
 {
@@ -49,8 +54,9 @@ void CatsAndCougars::count(string lword, string rword)
 
 }
 
-/*
-The reset function should only set the cats and cougars class member variables to 0.
+/**
+  * @brief Sets cats and cougars variables to 0
+  * @return none (void)
 */
 void CatsAndCougars::reset()
 {

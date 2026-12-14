@@ -8,6 +8,11 @@
 #include "StandardIncludes.h"
 #include "Engine.h"
 
+ /**
+  * @brief Entry point for morse translator.
+  * @param None
+  * @return 0 to indicate success.
+  */
 int main()
 {
     Engine* engine = new Engine();

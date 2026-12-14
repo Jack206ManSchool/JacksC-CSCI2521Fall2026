@@ -1,5 +1,15 @@
+/**
+ * @file Engine.cpp
+ * @author Jack Crawford
+ * @date 2026-12-13
+ * @brief Cat and Cougar game engine
+ */
+
 #include "Engine.h"
 
+/**
+  * @brief Engine Constructor
+*/
 Engine::Engine()
 {
 	catsAndCougars = new CatsAndCougars();
@@ -7,8 +17,8 @@ Engine::Engine()
 	wordGenerator = new WordGenerator(IS_DEBUG);
 }
 
-/*
-deallocate any pointers used by this class
+/**
+  * @brief deallocates any pointers used by this class
 */
 Engine::~Engine()
 {
@@ -17,6 +27,10 @@ Engine::~Engine()
 	delete catsAndCougars;
 }
 
+/**
+  * @brief Runs the main gameloop
+  * @return none (void)
+*/
 void Engine::play()
 {
 	// Call the Instructions static print function
@@ -61,6 +75,10 @@ void Engine::play()
 	} while (playAgain());
 }
 
+/**
+  * @brief Prompts the user to play again
+  * @return Bool 
+*/
 bool Engine::playAgain()
 {
 	char again = 'n';
@@ -70,11 +88,20 @@ bool Engine::playAgain()
 	return toupper(again) == 'Y';
 }
 
+/**
+  * @brief Outputs that the word is invalid
+  * @return none (void)
+*/
 void Engine::invalidPlayerGuess()
 {
 	cout << "Each guess must be an isogram " << WORD_LEN <<  " letters in length.Please try again." << endl;
 }
 
+/**
+  * @brief Gets player's guessed word
+  * @param string currentRound (Current game round number)
+  * @return String
+*/
 string Engine::getPlayerGuess(int currentRound)
 {
 	string word = "";
@@ -93,21 +120,40 @@ string Engine::getPlayerGuess(int currentRound)
 	return Utility::toLowerCase(word);
 }
 
+/**
+  * @brief Output that the player has won the game
+  * @return none (void)
+*/
 void Engine::playerWins()
 {
 	cout << "Congratulations! You guessed correctly!" << endl;
 }
 
+/**
+  * @brief Returns true if the player guesses the correct word
+  * @param string hiddenWord, playerGuess (the hidden word, the player input)
+  * @return Bool
+*/
 bool Engine::didPlayerWin(string hiddenWord, string playerGuess)
 {
 	return hiddenWord == playerGuess;
 }
 
+/**
+  * @brief Output that the player has lost the game
+  * @return none (void)
+*/
 void Engine::playerLoses()
 {
 	cout << "You lost but don't get discouraged!" << endl;
 }
 
+
+/**
+  * @brief Prints how many cats and cougars are in the player's input
+  * @param string hiddenWord, playerGuess (the hidden word, the player input)
+  * @return none (void)
+*/
 void Engine::incorrectGuess(string hiddenWord, string playerGuess)
 {
 	catsAndCougars->count(hiddenWord, playerGuess);
