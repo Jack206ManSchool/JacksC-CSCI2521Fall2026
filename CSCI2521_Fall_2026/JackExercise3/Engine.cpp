@@ -40,6 +40,7 @@ void Engine::play()
 				//	playerWins function.Then set the winner boolean to true and break the loop.
 				playerWins();
 				winner = true;
+				break;
 			}
 			else {
 				//  If the player did not win, call the incorrectGuess function and increment the
@@ -53,10 +54,7 @@ void Engine::play()
 		/*
 		interrogate the winner bool variable. If the player is not a winner, call the playerLoses function to output the losing message.
 		*/
-		if (winner) {
-			playerWins();
-		}
-		else {
+		if (!winner) {
 			playerLoses();
 		}
 
