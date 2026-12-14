@@ -11,7 +11,7 @@
 class Engine
 {
 private:
-    const bool IS_DEBUG = true;
+    const bool IS_DEBUG = false;
     const int WORD_LEN = 4;
     const int NUM_LIVES = 10;
 

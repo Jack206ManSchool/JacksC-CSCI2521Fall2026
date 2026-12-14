@@ -3,16 +3,20 @@
   "WorkspaceRootPath": "D:\\School\\College\\09 Fall 2026\\C\u002B\u002B2521\\Projects\\JacksC\u002B\u002BCSCI2521Fall2026\\CSCI2521_Fall_2026\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{9B1BF94D-B4F6-4197-AB1D-896AC4CA86BD}|JackExercise3\\JackExercise3.vcxproj|D:\\School\\College\\09 Fall 2026\\C\u002B\u002B2521\\Projects\\JacksC\u002B\u002BCSCI2521Fall2026\\CSCI2521_Fall_2026\\JackExercise3\\Exercise3_Jcrawford61.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{9B1BF94D-B4F6-4197-AB1D-896AC4CA86BD}|JackExercise3\\JackExercise3.vcxproj|solutionrelative:JackExercise3\\Exercise3_Jcrawford61.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{9B1BF94D-B4F6-4197-AB1D-896AC4CA86BD}|JackExercise3\\JackExercise3.vcxproj|D:\\School\\College\\09 Fall 2026\\C\u002B\u002B2521\\Projects\\JacksC\u002B\u002BCSCI2521Fall2026\\CSCI2521_Fall_2026\\JackExercise3\\Engine.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{9B1BF94D-B4F6-4197-AB1D-896AC4CA86BD}|JackExercise3\\JackExercise3.vcxproj|solutionrelative:JackExercise3\\Engine.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{9B1BF94D-B4F6-4197-AB1D-896AC4CA86BD}|JackExercise3\\JackExercise3.vcxproj|D:\\School\\College\\09 Fall 2026\\C\u002B\u002B2521\\Projects\\JacksC\u002B\u002BCSCI2521Fall2026\\CSCI2521_Fall_2026\\JackExercise3\\Instructions.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{9B1BF94D-B4F6-4197-AB1D-896AC4CA86BD}|JackExercise3\\JackExercise3.vcxproj|solutionrelative:JackExercise3\\Instructions.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{9B1BF94D-B4F6-4197-AB1D-896AC4CA86BD}|JackExercise3\\JackExercise3.vcxproj|D:\\School\\College\\09 Fall 2026\\C\u002B\u002B2521\\Projects\\JacksC\u002B\u002BCSCI2521Fall2026\\CSCI2521_Fall_2026\\JackExercise3\\WordGenerator.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{9B1BF94D-B4F6-4197-AB1D-896AC4CA86BD}|JackExercise3\\JackExercise3.vcxproj|solutionrelative:JackExercise3\\WordGenerator.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B1BF94D-B4F6-4197-AB1D-896AC4CA86BD}|JackExercise3\\JackExercise3.vcxproj|D:\\School\\College\\09 Fall 2026\\C\u002B\u002B2521\\Projects\\JacksC\u002B\u002BCSCI2521Fall2026\\CSCI2521_Fall_2026\\JackExercise3\\Exercise3_Jcrawford61.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{9B1BF94D-B4F6-4197-AB1D-896AC4CA86BD}|JackExercise3\\JackExercise3.vcxproj|solutionrelative:JackExercise3\\Exercise3_Jcrawford61.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{9B1BF94D-B4F6-4197-AB1D-896AC4CA86BD}|JackExercise3\\JackExercise3.vcxproj|D:\\School\\College\\09 Fall 2026\\C\u002B\u002B2521\\Projects\\JacksC\u002B\u002BCSCI2521Fall2026\\CSCI2521_Fall_2026\\JackExercise3\\Engine.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
@@ -29,10 +33,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{9B1BF94D-B4F6-4197-AB1D-896AC4CA86BD}|JackExercise3\\JackExercise3.vcxproj|D:\\School\\College\\09 Fall 2026\\C\u002B\u002B2521\\Projects\\JacksC\u002B\u002BCSCI2521Fall2026\\CSCI2521_Fall_2026\\JackExercise3\\Validator.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{9B1BF94D-B4F6-4197-AB1D-896AC4CA86BD}|JackExercise3\\JackExercise3.vcxproj|solutionrelative:JackExercise3\\Validator.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9B1BF94D-B4F6-4197-AB1D-896AC4CA86BD}|JackExercise3\\JackExercise3.vcxproj|D:\\School\\College\\09 Fall 2026\\C\u002B\u002B2521\\Projects\\JacksC\u002B\u002BCSCI2521Fall2026\\CSCI2521_Fall_2026\\JackExercise3\\Instructions.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{9B1BF94D-B4F6-4197-AB1D-896AC4CA86BD}|JackExercise3\\JackExercise3.vcxproj|solutionrelative:JackExercise3\\Instructions.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{9B1BF94D-B4F6-4197-AB1D-896AC4CA86BD}|JackExercise3\\JackExercise3.vcxproj|D:\\School\\College\\09 Fall 2026\\C\u002B\u002B2521\\Projects\\JacksC\u002B\u002BCSCI2521Fall2026\\CSCI2521_Fall_2026\\JackExercise3\\CatsAndCougars.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
@@ -60,17 +60,17 @@
         },
         {
           "DockedWidth": 4,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "Engine.h",
               "DocumentMoniker": "D:\\School\\College\\09 Fall 2026\\C\u002B\u002B2521\\Projects\\JacksC\u002B\u002BCSCI2521Fall2026\\CSCI2521_Fall_2026\\JackExercise3\\Engine.h",
               "RelativeDocumentMoniker": "JackExercise3\\Engine.h",
               "ToolTip": "D:\\School\\College\\09 Fall 2026\\C\u002B\u002B2521\\Projects\\JacksC\u002B\u002BCSCI2521Fall2026\\CSCI2521_Fall_2026\\JackExercise3\\Engine.h",
               "RelativeToolTip": "JackExercise3\\Engine.h",
-              "ViewState": "AgIAABIAAAAAAAAAAAAAABUAAAAVAAAAAAAAAA==",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAoAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
               "WhenOpened": "2026-12-14T02:53:04.964Z",
               "EditorCaption": "",
@@ -92,13 +92,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
               "Title": "Exercise3_Jcrawford61.cpp",
               "DocumentMoniker": "D:\\School\\College\\09 Fall 2026\\C\u002B\u002B2521\\Projects\\JacksC\u002B\u002BCSCI2521Fall2026\\CSCI2521_Fall_2026\\JackExercise3\\Exercise3_Jcrawford61.cpp",
               "RelativeDocumentMoniker": "JackExercise3\\Exercise3_Jcrawford61.cpp",
               "ToolTip": "D:\\School\\College\\09 Fall 2026\\C\u002B\u002B2521\\Projects\\JacksC\u002B\u002BCSCI2521Fall2026\\CSCI2521_Fall_2026\\JackExercise3\\Exercise3_Jcrawford61.cpp",
               "RelativeToolTip": "JackExercise3\\Exercise3_Jcrawford61.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-12-14T00:23:19.066Z",
               "EditorCaption": "",
@@ -106,13 +106,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "Engine.cpp",
               "DocumentMoniker": "D:\\School\\College\\09 Fall 2026\\C\u002B\u002B2521\\Projects\\JacksC\u002B\u002BCSCI2521Fall2026\\CSCI2521_Fall_2026\\JackExercise3\\Engine.cpp",
               "RelativeDocumentMoniker": "JackExercise3\\Engine.cpp",
               "ToolTip": "D:\\School\\College\\09 Fall 2026\\C\u002B\u002B2521\\Projects\\JacksC\u002B\u002BCSCI2521Fall2026\\CSCI2521_Fall_2026\\JackExercise3\\Engine.cpp",
               "RelativeToolTip": "JackExercise3\\Engine.cpp",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAnwDoAAAADAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADoAAAADAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-12-14T00:21:26.302Z",
               "EditorCaption": "",
@@ -120,13 +120,27 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 1,
+              "Title": "Instructions.cpp",
+              "DocumentMoniker": "D:\\School\\College\\09 Fall 2026\\C\u002B\u002B2521\\Projects\\JacksC\u002B\u002BCSCI2521Fall2026\\CSCI2521_Fall_2026\\JackExercise3\\Instructions.cpp",
+              "RelativeDocumentMoniker": "JackExercise3\\Instructions.cpp",
+              "ToolTip": "D:\\School\\College\\09 Fall 2026\\C\u002B\u002B2521\\Projects\\JacksC\u002B\u002BCSCI2521Fall2026\\CSCI2521_Fall_2026\\JackExercise3\\Instructions.cpp",
+              "RelativeToolTip": "JackExercise3\\Instructions.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-14T00:21:32.463Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
               "Title": "CatsAndCougars.cpp",
               "DocumentMoniker": "D:\\School\\College\\09 Fall 2026\\C\u002B\u002B2521\\Projects\\JacksC\u002B\u002BCSCI2521Fall2026\\CSCI2521_Fall_2026\\JackExercise3\\CatsAndCougars.cpp",
               "RelativeDocumentMoniker": "JackExercise3\\CatsAndCougars.cpp",
               "ToolTip": "D:\\School\\College\\09 Fall 2026\\C\u002B\u002B2521\\Projects\\JacksC\u002B\u002BCSCI2521Fall2026\\CSCI2521_Fall_2026\\JackExercise3\\CatsAndCougars.cpp",
               "RelativeToolTip": "JackExercise3\\CatsAndCougars.cpp",
-              "ViewState": "AgIAABsAAAAAAAAAAAAAAB4AAAAfAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-12-14T00:21:13.298Z",
               "EditorCaption": "",
@@ -134,7 +148,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "Utility.cpp",
               "DocumentMoniker": "D:\\School\\College\\09 Fall 2026\\C\u002B\u002B2521\\Projects\\JacksC\u002B\u002BCSCI2521Fall2026\\CSCI2521_Fall_2026\\JackExercise3\\Utility.cpp",
               "RelativeDocumentMoniker": "JackExercise3\\Utility.cpp",
@@ -148,7 +162,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "Validator.cpp",
               "DocumentMoniker": "D:\\School\\College\\09 Fall 2026\\C\u002B\u002B2521\\Projects\\JacksC\u002B\u002BCSCI2521Fall2026\\CSCI2521_Fall_2026\\JackExercise3\\Validator.cpp",
               "RelativeDocumentMoniker": "JackExercise3\\Validator.cpp",
@@ -157,20 +171,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-12-14T03:05:58.591Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%3"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "Instructions.cpp",
-              "DocumentMoniker": "D:\\School\\College\\09 Fall 2026\\C\u002B\u002B2521\\Projects\\JacksC\u002B\u002BCSCI2521Fall2026\\CSCI2521_Fall_2026\\JackExercise3\\Instructions.cpp",
-              "RelativeDocumentMoniker": "JackExercise3\\Instructions.cpp",
-              "ToolTip": "D:\\School\\College\\09 Fall 2026\\C\u002B\u002B2521\\Projects\\JacksC\u002B\u002BCSCI2521Fall2026\\CSCI2521_Fall_2026\\JackExercise3\\Instructions.cpp",
-              "RelativeToolTip": "JackExercise3\\Instructions.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-12-14T00:21:32.463Z",
               "EditorCaption": "",
               "OwnerCaption": "%3"
             },

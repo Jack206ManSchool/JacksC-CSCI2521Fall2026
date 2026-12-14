@@ -1,3 +1,10 @@
+/**
+ * @file Exercise3_Jcrawford61.cpp
+ * @author Jack Crawford
+ * @date 2026-12-13
+ * @brief This program plays a game of cats and cougars
+ */
+
 #include "StandardIncludes.h"
 #include "Engine.h"
 
