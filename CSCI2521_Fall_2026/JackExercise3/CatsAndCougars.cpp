@@ -27,13 +27,25 @@ int CatsAndCougars::getCougars()
 }
 
 /*
-TODO: the count function will implement the logic to count
+the count function will implement the logic to count
 cats and cougars. Ensure the reset function is called first.
 By callin the reset function, the count function ensures
 the cats and cougars class member variables are reset to 0.
 */
 void CatsAndCougars::count(string lword, string rword)
 {
+    reset();
+    int i = 0;
+
+    for (char curLetter : rword) {
+        if (curLetter == lword.at(i)) {
+            cats++;
+        } 
+        else if (lword.find(curLetter) != string::npos){
+            cougars++;
+        }
+        i++;
+    }
 
 }
 
