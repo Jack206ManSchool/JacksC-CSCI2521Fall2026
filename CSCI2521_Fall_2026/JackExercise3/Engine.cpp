@@ -18,7 +18,7 @@ Engine::Engine()
 }
 
 /**
-  * @brief deallocates any pointers used by this class
+  * @brief Deallocates any pointers used by this class
 */
 Engine::~Engine()
 {
@@ -28,7 +28,7 @@ Engine::~Engine()
 }
 
 /**
-  * @brief Runs the main gameloop
+  * @brief Runs the main game loop
   * @return none (void)
 */
 void Engine::play()
@@ -99,7 +99,7 @@ void Engine::invalidPlayerGuess()
 
 /**
   * @brief Gets player's guessed word
-  * @param string currentRound (Current game round number)
+  * @param Int currentRound (Current game round number)
   * @return String
 */
 string Engine::getPlayerGuess(int currentRound)

@@ -9,7 +9,7 @@
 #include "Engine.h"
 
  /**
-  * @brief Entry point for morse translator.
+  * @brief Entry point for cats and cougars program
   * @param None
   * @return 0 to indicate success.
   */
