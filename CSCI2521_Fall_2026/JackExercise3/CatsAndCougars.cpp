@@ -1,31 +1,29 @@
 #include "CatsAndCougars.h"
 
 /*
-TODO: the constructor should call the reset function.
+the constructor should call the reset function.
 The reset function will set both the cats and cougars
 class member variables to 0.
 */
 CatsAndCougars::CatsAndCougars()
 {
-    
+    reset();
 }
 
 /*
-TODO: the getCats getter/accessor function only returns
-the value of the cats class member variable.
+the getCats getter/accessor function only returns the value of the cats class member variable.
 */
 int CatsAndCougars::getCats()
 {
-	return 0;
+	return cats;
 }
 
 /*
-TODO: the getCougars getter/accessor function only returns
-the value of the cougars class member variable.
+the getCougars getter/accessor function only returns the value of the cougars class member variable.
 */
 int CatsAndCougars::getCougars()
 {
-    return 0;
+    return cougars;
 }
 
 /*
@@ -40,10 +38,10 @@ void CatsAndCougars::count(string lword, string rword)
 }
 
 /*
-TODO: The reset function should only set the cats and cougars
-class member variables to 0.
+The reset function should only set the cats and cougars class member variables to 0.
 */
 void CatsAndCougars::reset()
 {
-
+    cats = 0;
+    cougars = 0;
 }
